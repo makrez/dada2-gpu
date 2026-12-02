@@ -1,0 +1,6 @@
+export(dada_gpu)
+
+importFrom(dada2, getDadaOpt, getErrors, loessErrfun)
+importFrom(methods, as)
+importFrom(parallel, detectCores)
+importFrom(utils, read.delim, write.table)

@@ -1,0 +1,22 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/dada2-core",
+    "crates/dada2-cli",
+    "crates/dada2-cuda",
+    "crates/dada2-validate",
+]
+
+[workspace.package]
+edition = "2021"
+version = "0.1.0"
+license = "LGPL-3.0-only"
+authors = ["Marco Kreuzer <makrez.bioinformatics@proton.me>"]
+repository = "https://github.com/makrez/dada2-gpu"
+description = "GPU-accelerated Rust reimplementation of the DADA2 denoising step"
+readme = "README.md"
+
+[workspace.dependencies]
+anyhow = "1"
+clap = { version = "4", features = ["derive"] }
+flate2 = "1"

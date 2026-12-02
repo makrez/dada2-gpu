@@ -1,0 +1,42 @@
+# NOTE: recorded from a maintainer checkout; the source pipeline outputs under results_test/ that this check reads are not distributed (see scripts/r/README.md).
+dada2 version: 1.40.0 
+Pipeline inspection (results_test/pipeline_info):
+  - Workflow process: DADA2_WORKFLOW:dada2_denoise_independent (pool = FALSE, independent per-sample)
+  - Pre-denoising step: DADA2_WORKFLOW:dada2_filter_ccs (filterAndTrim on filtered_input_FASTQ/*.filterQ20.downsampled.fastq.gz)
+    * ctrl_1010 (ITS): maxEE=2, minLen=500, maxLen=1000, truncQ=0, rm.phix=FALSE (from execution_report.html)
+    * ctr_EB (16S): maxEE=2, minLen=1000, maxLen=1600, truncQ=0, rm.phix=FALSE (matches 116 filtered_reads in filter_stats.tsv)
+    * 18S_mock_sample (18S): maxEE=2, minLen=3500, maxLen=6000, truncQ=0, rm.phix=FALSE (matches 123 filtered_reads in filter_stats.tsv)
+
+Sample 1 - 116 reads in 111 unique sequences.
+=== Sample: ctr_EB (in=180, filtered=116, uniques=111, obj_map=111, dada_time=0.3540s) ===
+Sample 1 - 123 reads in 91 unique sequences.
+=== Sample: 18S_mock_sample (in=180, filtered=123, uniques=91, obj_map=91, dada_time=21.9590s) ===
+  [18S_mock_sample] pval: identical=FALSE, all.equal=TRUE
+Sample 1 - 171 reads in 79 unique sequences.
+=== Sample: ctrl_1010 (in=180, filtered=171, uniques=79, obj_map=79, dada_time=0.0470s) ===
+
+=== Summary Table ===
+          sample      field identical all_equal          status
+          ctr_EB   denoised      TRUE      TRUE            PASS
+          ctr_EB clustering      TRUE      TRUE            PASS
+          ctr_EB birth_subs      TRUE      TRUE            PASS
+          ctr_EB        map      TRUE      TRUE            PASS
+          ctr_EB       pval      TRUE      TRUE            PASS
+          ctr_EB   sequence      TRUE      TRUE            PASS
+ 18S_mock_sample   denoised      TRUE      TRUE            PASS
+ 18S_mock_sample clustering      TRUE      TRUE            PASS
+ 18S_mock_sample birth_subs      TRUE      TRUE            PASS
+ 18S_mock_sample        map      TRUE      TRUE            PASS
+ 18S_mock_sample       pval     FALSE      TRUE PASS(all.equal)
+ 18S_mock_sample   sequence      TRUE      TRUE            PASS
+       ctrl_1010   denoised      TRUE      TRUE            PASS
+       ctrl_1010 clustering      TRUE      TRUE            PASS
+       ctrl_1010 birth_subs      TRUE      TRUE            PASS
+       ctrl_1010        map      TRUE      TRUE            PASS
+       ctrl_1010       pval      TRUE      TRUE            PASS
+       ctrl_1010   sequence      TRUE      TRUE            PASS
+
+=== Timings (seconds, dada() only, multithread=FALSE) ===
+  ctr_EB             0.3540 s
+  18S_mock_sample    21.9590 s
+  ctrl_1010          0.0470 s

@@ -1,0 +1,23 @@
+[package]
+name = "dada2-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+description.workspace = true
+readme.workspace = true
+
+[features]
+profiling = ["dada2-core/profiling"]
+cuda = ["dep:dada2-cuda", "dada2-cuda/cuda"]
+
+[[bin]]
+name = "dada2-gpu"
+path = "src/main.rs"
+
+[dependencies]
+anyhow.workspace = true
+clap.workspace = true
+dada2-core = { path = "../dada2-core" }
+dada2-cuda = { path = "../dada2-cuda", optional = true }

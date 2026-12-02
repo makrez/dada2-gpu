@@ -1,0 +1,48 @@
+cff-version: 1.2.0
+message: "If you use dada2-gpu, please cite this software and the original DADA2 paper (Callahan et al., 2016)."
+title: "dada2-gpu: GPU-accelerated Rust reimplementation of the DADA2 denoising step"
+abstract: >-
+  dada2-gpu is an independent, GPU-accelerated Rust reimplementation of the
+  DADA2 denoising step (dada2::dada()). It reproduces the output of R dada2
+  1.40.0 for the single denoising step and provides a CUDA backend. It is not
+  affiliated with, endorsed by, or a wrapper around the dada2 package or its
+  authors.
+authors:
+  - family-names: Kreuzer
+    given-names: Marco
+    email: makrez.bioinformatics@proton.me
+version: 0.1.0
+date-released: 2026-12-02
+license: LGPL-3.0-only
+repository-code: https://github.com/makrez/dada2-gpu
+type: software
+keywords:
+  - amplicon
+  - DADA2
+  - denoising
+  - GPU
+  - CUDA
+  - Rust
+  - bioinformatics
+references:
+  - type: article
+    title: "DADA2: High-resolution sample inference from Illumina amplicon data"
+    authors:
+      - family-names: Callahan
+        given-names: Benjamin J.
+      - family-names: McMurdie
+        given-names: Paul J.
+      - family-names: Rosen
+        given-names: Michael J.
+      - family-names: Han
+        given-names: Andrew W.
+      - family-names: Johnson
+        given-names: Amy Jo A.
+      - family-names: Holmes
+        given-names: Susan P.
+    journal: Nature Methods
+    volume: 13
+    start: 581
+    end: 583
+    year: 2016
+    doi: 10.1038/nmeth.3869

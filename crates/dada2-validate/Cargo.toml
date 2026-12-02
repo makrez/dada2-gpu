@@ -1,0 +1,14 @@
+[package]
+name = "dada2-validate"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+description.workspace = true
+readme.workspace = true
+
+[dependencies]
+anyhow.workspace = true
+clap.workspace = true
+dada2-core = { path = "../dada2-core" }

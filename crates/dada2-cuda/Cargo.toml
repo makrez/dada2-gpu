@@ -1,0 +1,18 @@
+[package]
+name = "dada2-cuda"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+description.workspace = true
+readme.workspace = true
+
+[features]
+default = []
+cuda = ["dep:cudarc"]
+
+[dependencies]
+anyhow.workspace = true
+dada2-core = { path = "../dada2-core" }
+cudarc = { version = "0.19", default-features = false, features = ["std", "driver", "nvrtc", "fallback-dynamic-loading", "cuda-12060"], optional = true }

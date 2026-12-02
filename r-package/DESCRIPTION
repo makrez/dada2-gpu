@@ -1,0 +1,26 @@
+Package: dada2gpu
+Type: Package
+Title: GPU-Accelerated DADA2 Denoising Step (Unofficial)
+Version: 0.1.0
+Authors@R: person(given = "Marco", family = "Kreuzer",
+    email = "makrez.bioinformatics@proton.me", role = c("aut", "cre", "cph"))
+Description: An in-memory R interface to the dada2-gpu Rust command-line
+    tool, a GPU-accelerated reimplementation of the DADA2 amplicon denoising
+    step (dada2::dada()).  dada_gpu() drives the external binary and reassembles
+    the same S4 "dada" object(s) that dada2::dada() would have returned, so it
+    can be used as a drop-in replacement for denoising while leaving error
+    learning and the rest of the DADA2 pipeline in R.  This package is an
+    independent reimplementation and is NOT affiliated with, endorsed by, or a
+    wrapper around the dada2 package or its authors.  The dada2-gpu binary is a
+    separate artifact and must be installed separately.
+License: LGPL-3
+URL: https://github.com/makrez/dada2-gpu
+BugReports: https://github.com/makrez/dada2-gpu/issues
+Encoding: UTF-8
+Imports:
+    dada2,
+    methods,
+    parallel,
+    utils
+Suggests:
+    jsonlite

@@ -1,0 +1,15 @@
+pub mod align;
+pub mod cluster;
+pub mod containers;
+pub mod dada;
+pub mod derep;
+pub mod error;
+pub mod fastq;
+pub mod gpu_emu;
+pub mod kmers;
+pub mod lambda;
+#[cfg(feature = "profiling")]
+pub mod profile;
+pub mod pval;
+pub mod soa;
+pub mod subs;
