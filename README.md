@@ -34,7 +34,7 @@ so `makeSequenceTable()` and every downstream step work unchanged.
 
 ## Running it in a Nextflow pipeline
 
-A Nextflow integration exists for the [HiFi-16S-workflow pipeline](www.github.com/makrez/HiFi-16S-workflow) process
+A Nextflow integration exists for the [HiFi-16S-workflow pipeline](https://github.com/makrez/HiFi-16S-workflow) process
 `dada2_denoise_gpu`, selected with `--denoise_backend gpu`, running the
 container `makrezdocker/dada2-gpu:0.1.2`.
 
